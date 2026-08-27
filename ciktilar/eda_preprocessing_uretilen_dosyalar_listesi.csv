@@ -1,0 +1,47 @@
+dosya,aciklama,kaynak,basarili
+eda/eda_dataset_genel_bakis_tablosu.png,Veri seti genel bakis tablosu,src/data_loader.load_raw_data(),True
+eda/eda_dataset_columns_ozeti_tablosu.png,Kolon isimleri / tipleri / eksik deger ozeti,src/data_loader.load_raw_data(),True
+eda/eda_target_dagilimi_biopsy.png,Biopsy target dagilimi (class imbalance),build_target(df_filtered),True
+eda/eda_target_oranlari_tablosu.png,Biopsy=0/1 sayilari ve oranlari,build_target(df_filtered),True
+eda/eda_missing_values_tablosu.png,Kolon bazinda missing count ve ratio,src/data_loader.load_raw_data(),True
+eda/eda_missing_values_barplot.png,En cok missing iceren kolonlar bar chart,src/data_loader.load_raw_data(),True
+eda/eda_missing_values_top_features.png,IUD / Hormonal / STD time vurgulu missing ozeti,src/data_loader.load_raw_data(),True
+eda/eda_missingness_pattern_ozeti.png,Yapisal missingness mantigi ozeti,CervicalPreprocessor._std_block(),True
+eda/eda_duplicate_ozeti.png,Duplicate count ve oran ozeti,src/data_loader.load_raw_data(),True
+eda/eda_logical_quality_checks.png,Mantiksal kalite kontrolleri ozeti,CervicalPreprocessor._quality_filter(),True
+eda/eda_age_histogram.png,Age histogram,src/data_loader.load_raw_data(),True
+eda/eda_num_of_pregnancies_histogram.png,Num of pregnancies histogram,src/data_loader.load_raw_data(),True
+eda/eda_number_of_sexual_partners_histogram.png,Number of sexual partners histogram,src/data_loader.load_raw_data(),True
+eda/eda_first_sexual_intercourse_histogram.png,First sexual intercourse histogram,src/data_loader.load_raw_data(),True
+eda/eda_smokes_years_histogram.png,Smokes (years) histogram,src/data_loader.load_raw_data(),True
+eda/eda_smokes_packs_year_histogram.png,Smokes (packs/year) histogram,src/data_loader.load_raw_data(),True
+eda/eda_hormonal_contraceptives_years_histogram.png,Hormonal Contraceptives (years) histogram,src/data_loader.load_raw_data(),True
+eda/eda_iud_years_histogram.png,IUD (years) histogram,src/data_loader.load_raw_data(),True
+eda/eda_numeric_histograms_panel.png,Onemli sayisal degiskenler panel histogram,src/data_loader.load_raw_data(),True
+eda/eda_numeric_boxplots.png,Sayisal degiskenler boxplot grid,src/data_loader.load_raw_data(),True
+eda/eda_selected_feature_boxplots.png,Secilmis ozellikler boxplot,src/data_loader.load_raw_data(),True
+eda/eda_binary_feature_positivity_rates.png,Binary feature pozitiflik oranlari,src/data_loader.load_raw_data(),True
+eda/eda_categorical_feature_summary_table.png,Secilmis kategorik/binary ozet tablo,src/data_loader.load_raw_data(),True
+eda/eda_smoking_status_distribution.png,Smoking status turetilmis yapi dagilimi,CervicalPreprocessor._feature_engineering(),True
+eda/eda_correlation_heatmap_full.png,Numeric correlation heatmap,src/data_loader.load_raw_data(),True
+eda/eda_targets_correlation_heatmap.png,Target kolonlari arasi korelasyon,src/data_loader.load_raw_data(),True
+eda/eda_correlation_with_biopsy.png,Biopsy ile feature korelasyonlari,src/data_loader.load_raw_data(),True
+eda/eda_high_correlation_warning.png,Yuksek korelasyonlu feature ciftleri,df_featured / final X matrix,True
+preprocessing/preprocessing_logical_filtering_ozeti.png,Logical filtering ozeti,CervicalPreprocessor._quality_filter(),True
+preprocessing/preprocessing_removed_rows_ozeti.png,Cikarma nedeni ve satir sayisi,CervicalPreprocessor._quality_filter(),True
+preprocessing/preprocessing_leakage_drop_karari.png,Leakage kolonlari ve nedenleri,config/columns.yaml leakage_columns,True
+preprocessing/preprocessing_dx_senaryo_ozeti.png,Dx Included vs Dx Excluded senaryo ozeti,config/columns.yaml dx_columns,True
+preprocessing/preprocessing_drop_kararlari_tablosu.png,Drop edilen kolonlar ve nedenleri,config/columns.yaml,True
+preprocessing/preprocessing_feature_engineering_ozeti.png,Olusturulan feature family ozeti,CervicalPreprocessor pipeline steps,True
+preprocessing/preprocessing_std_features_ozeti.png,STD engineered feature aciklamalari,CervicalPreprocessor._std_block(),True
+preprocessing/preprocessing_missingness_indicators_tablosu.png,Missingness indicator aciklamalari,CervicalPreprocessor._flag_imputer(),True
+preprocessing/preprocessing_smoking_features_ozeti.png,Smoking feature engineering ozeti,CervicalPreprocessor._feature_engineering(),True
+preprocessing/preprocessing_hormonal_iud_features_ozeti.png,Hormonal / IUD feature ozeti,CervicalPreprocessor._flag_imputer(),True
+preprocessing/preprocessing_other_engineered_features.png,Diger engineered feature ozeti,CervicalPreprocessor._feature_engineering(),True
+preprocessing/preprocessing_imputation_strategy_tablosu.png,Imputasyon stratejisi ozeti,CervicalPreprocessor + config/columns.yaml,True
+preprocessing/preprocessing_fold_safe_imputation_ozeti.png,Fold-safe imputation ozeti,CervicalPreprocessor production vs parity mode,True
+preprocessing/preprocessing_final_matrix_sanity_checks.png,Final matrix sanity checks,run_parity_check() -> X,True
+preprocessing/preprocessing_final_feature_groups_tablosu.png,Final feature mantiksal gruplari,run_parity_check() feature columns,True
+preprocessing/preprocessing_correlated_feature_warning.png,Yuksek korelasyonlu feature uyarisi,final X correlation matrix,True
+preprocessing/preprocessing_model_features_correlation_heatmap.png,Modele giren tum feature korelasyon heatmap,run_parity_check() final X matrix,True
+preprocessing/preprocessing_modeling_ready_summary.png,Modeling-ready ozet,CervicalPreprocessor + config/columns.yaml,True

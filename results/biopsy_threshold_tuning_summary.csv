@@ -1,0 +1,4 @@
+Model,Threshold_Mean,Threshold_Std,Threshold_Median,Threshold_Min,Threshold_Max,Threshold_Instability_Flag,PR_AUC_Mean,PR_AUC_Std,MCC_0.5_Mean,MCC_Tuned_Mean,Delta_MCC,Recall_0.5_Mean,Recall_Tuned_Mean,Delta_Recall,Specificity_0.5_Mean,Specificity_Tuned_Mean,Delta_Specificity,Precision_0.5_Mean,Precision_Tuned_Mean,Delta_Precision,F1_0.5_Mean,F1_Tuned_Mean,Delta_F1,Recall_Constraint_Success_Rate
+ExtraTrees,0.5356,0.0839,0.5200,0.3600,0.7000,,0.1835,0.0746,0.1778,0.1214,-0.0564,0.3673,0.2982,-0.0691,0.8802,0.8702,-0.0099,0.1758,0.1397,-0.0361,0.2352,0.1804,-0.0548,1.0000
+LogReg-L2,0.6312,0.1062,0.6000,0.5100,0.8100,,0.1840,0.0696,0.1705,0.1461,-0.0243,0.4582,0.2764,-0.1818,0.8180,0.9071,0.0891,0.1491,0.1729,0.0238,0.2239,0.2012,-0.0227,1.0000
+Stacking,0.5396,0.0397,0.5300,0.4600,0.6600,,0.1802,0.0613,0.1326,0.1226,-0.0100,0.5527,0.3600,-0.1927,0.6989,0.8268,0.1279,0.1114,0.1320,0.0206,0.1847,0.1795,-0.0052,1.0000

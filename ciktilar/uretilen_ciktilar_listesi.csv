@@ -1,0 +1,33 @@
+dosya,aciklama,kaynak,basarili
+benchmark\benchmark_model_karsilastirma_tablosu.png,13 model ana metrik karsilastirma tablosu,results\biopsy_dx_included_results.csv,True
+benchmark\benchmark_pr_auc_siralama_grafigi.png,PR-AUC siralama bar chart,results\biopsy_dx_included_results.csv,True
+benchmark\benchmark_mcc_siralama_grafigi.png,MCC siralama bar chart,results\biopsy_dx_included_results.csv,True
+benchmark\benchmark_recall_specificity_karsilastirma.png,Recall vs Specificity karsilastirma,results\biopsy_dx_included_results.csv,True
+benchmark\benchmark_finalist_ozeti.png,Finalist modeller ozet tablosu,results\biopsy_dx_included_results.csv,True
+benchmark\logreg_vs_extratrees_paired_karsilastirma_tablosu.png,LogReg vs ExtraTrees paired karsilastirma tablosu,results\biopsy_dx_included_results.csv,True
+benchmark\logreg_vs_extratrees_metric_delta_grafigi.png,LogReg vs ExtraTrees metric delta grafigi,results\biopsy_dx_included_results.csv,True
+shap/logreg_shap_global_importance.png,LogReg global SHAP importance,results/explainability/logreg_l2_shap_global.csv,True
+shap/logreg_shap_beeswarm.png,LogReg SHAP beeswarm plot,results/explainability/logreg_l2_shap_records.csv,True
+shap/logreg_dx_feature_katkisi_tablosu.png,Dx feature katkisi tablosu,results/explainability/logreg_l2_shap_global.csv,True
+shap/logreg_missingness_indicator_katkisi_tablosu.png,Missingness indicator katkisi tablosu,results/explainability/logreg_l2_shap_global.csv,True
+shap/logreg_false_negative_analizi_tablosu.png,False negative analizi tablosu,results/explainability/logreg_l2_false_negative_shap.csv,True
+shap/logreg_shap_vs_coefficient_tablosu.png,SHAP vs coefficient tablosu,results/explainability/logreg_l2_shap_vs_coefficients.csv,True
+shap/logreg_coefficient_stability_tablosu.png,Coefficient stability tablosu,results/explainability/logreg_l2_coefficient_stability.csv,True
+shap/logreg_shap_dependence_hormonal_contraceptives_years.png,SHAP dependence plot — Hormonal_Contraceptives_years,results/explainability/logreg_l2_shap_records.csv,True
+shap/logreg_shap_dependence_num_of_pregnancies.png,SHAP dependence plot — Num_of_pregnancies,results/explainability/logreg_l2_shap_records.csv,True
+shap/logreg_shap_dependence_smokes_years.png,SHAP dependence plot — Smokes_years,results/explainability/logreg_l2_shap_records.csv,True
+optuna_logreg\optuna_logreg_untuned_vs_tuned_tablosu.png,Untuned vs tuned karsilastirma tablosu,results/optimization/logreg_l2_optuna_comparison.csv,True
+optuna_logreg\optuna_logreg_metric_karsilastirma_grafigi.png,Ana metrikler untuned vs tuned grafigi,results/optimization/logreg_l2_optuna_comparison.csv,True
+optuna_logreg\optuna_logreg_best_c_dagilimi.png,Best C dagilimi histogram,results/optimization/logreg_l2_optuna_outer_folds.csv,True
+optuna_logreg\optuna_logreg_trial_gecmisi.png,Optuna trial gecmisi,results/optimization/logreg_l2_optuna_trials.csv,True
+optuna_logreg\optuna_logreg_verdict_ozeti.png,Optuna verdict ozeti,results/optimization/logreg_l2_optuna_comparison.csv,True
+flaml\flaml_vs_logreg_metric_karsilastirma.png,FLAML vs LogReg ana metrik karsilastirma,results/flaml/flaml_paired_comparison.csv,True
+flaml\flaml_model_secim_sikligi.png,FLAML model secim sikligi,results/flaml/flaml_model_selection_frequency.csv,True
+flaml\flaml_pr_auc_paired_wins.png,PR-AUC paired fold wins,results/flaml/flaml_paired_comparison.csv,True
+flaml\flaml_performans_ozeti_tablosu.png,FLAML performans ozeti tablosu,results/flaml/flaml_vs_logreg_comparison.csv,True
+flaml\flaml_best_estimator_dagilimi.png,Best estimator dagilimi,results/flaml/flaml_best_configs.csv,True
+flaml\flaml_verdict_ozeti.png,FLAML verdict ozeti,results/flaml/flaml_paired_comparison.csv,True
+final_ozet\final_model_karari_ozeti.png,Final model karari ozeti,results/biopsy_dx_included_results.csv + optimization + flaml,True
+final_ozet\model_secim_sureci_akisi.png,Model secim sureci akis diyagrami,pipeline stages (synthetic diagram),True
+final_ozet\tum_ana_sonuclar_tek_bakis_tablosu.png,Tum ana sonuclar tek bakis tablosu,multiple results/ sources,True
+final_ozet\current_checkpoint_ozeti.png,Current checkpoint ozeti,project status summary,True

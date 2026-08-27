@@ -1,0 +1,78 @@
+# Primary modeling target: Biopsy-positive outcome prediction
+target_column: Biopsy
+
+# Post-outcome / screening columns — never used as predictors
+leakage_columns:
+  - Biopsy
+  - Hinselmann
+  - Schiller
+  - Citology
+
+# Domain/manual drop — redundant or near-constant raw columns
+drop_columns:
+  - "STDs:cervical condylomatosis"
+  - "STDs:AIDS"
+
+# Engineered-then-drop — raw time columns replaced by std_* engineered features
+engineered_drop_columns:
+  - "STDs: Time since first diagnosis"
+  - "STDs: Time since last diagnosis"
+
+std_binary_columns:
+  - "STDs:condylomatosis"
+  - "STDs:cervical condylomatosis"
+  - "STDs:vaginal condylomatosis"
+  - "STDs:vulvo-perineal condylomatosis"
+  - "STDs:syphilis"
+  - "STDs:pelvic inflammatory disease"
+  - "STDs:genital herpes"
+  - "STDs:molluscum contagiosum"
+  - "STDs:AIDS"
+  - "STDs:HIV"
+  - "STDs:Hepatitis B"
+  - "STDs:HPV"
+
+std_count_columns:
+  - "STDs (number)"
+  - "STDs: Number of diagnosis"
+
+std_time_columns:
+  - "STDs: Time since first diagnosis"
+  - "STDs: Time since last diagnosis"
+
+# Dx ablation: clinically proximal to Biopsy outcome
+dx_columns:
+  - Dx
+  - "Dx:Cancer"
+  - "Dx:CIN"
+  - "Dx:HPV"
+
+flag_year_pairs:
+  - - Smokes
+    - "Smokes (years)"
+  - - "Hormonal Contraceptives"
+    - "Hormonal Contraceptives (years)"
+  - - IUD
+    - "IUD (years)"
+
+continuous_columns:
+  - Age
+  - "Number of sexual partners"
+  - "First sexual intercourse"
+  - "Num of pregnancies"
+
+age_bins: [0, 20, 25, 30, 35, 40, 100]
+
+random_state: 42
+cv_n_splits: 5
+cv_n_repeats: 5
+
+exclude_dx_columns: false
+
+# Finalist threshold tuning (separate stage — benchmark stays at threshold=0.5)
+inner_cv_n_splits: 5
+threshold_min: 0.05
+threshold_max: 0.95
+threshold_step: 0.01
+threshold_strategy: recall60_mcc
+threshold_recall_min: 0.60

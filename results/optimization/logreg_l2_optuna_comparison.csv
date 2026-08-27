@@ -1,0 +1,9 @@
+Metric,Untuned_Mean,Tuned_Mean,Mean_Delta,Untuned_Std,Tuned_Std,Tuned_Wins,Untuned_Wins,Ties,Bootstrap_CI_Lower,Bootstrap_CI_Upper,Wilcoxon_Stat,Wilcoxon_p,Effect_Size,Effect_Size_Label
+PR_AUC,0.1840,0.1758,-0.0082,0.0682,0.0631,7,18,0,-0.0157,-0.0009,85.0000,0.0367,-0.4769,moderate
+MCC,0.1705,0.1871,0.0166,0.0813,0.0792,16,9,0,0.0028,0.0305,82.0000,0.0296,0.4954,moderate
+Recall,0.4582,0.4582,0.0000,0.1298,0.1246,15,10,0,-0.0254,0.0255,139.0000,0.5266,0.1446,small
+Specificity,0.8180,0.8345,0.0165,0.0298,0.0361,19,5,1,,,,,,
+Precision,0.1491,0.1630,0.0139,0.0422,0.0442,17,4,4,,,,,,
+F1,0.2239,0.2386,0.0147,0.0609,0.0611,18,7,0,,,,,,
+ROC_AUC,0.6490,0.6546,0.0056,0.0930,0.0956,15,10,0,,,,,,
+Balanced_Accuracy,0.6381,0.6463,0.0082,0.0662,0.0626,15,6,4,,,,,,

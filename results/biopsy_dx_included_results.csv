@@ -1,0 +1,14 @@
+Rank,Model,PR_AUC_Mean,PR_AUC_Std,MCC_Mean,MCC_Std,Recall_Mean,Recall_Std,Specificity_Mean,Specificity_Std,Precision_Mean,F1_Mean,ROC_AUC_Mean,Balanced_Accuracy_Mean,Accuracy_Mean,Imbalance_Handling
+1,kNN,0.2141,0.1066,0.0945,0.1382,0.0327,0.0436,0.9978,0.0053,0.3300,0.0587,0.6691,0.5152,0.9358,no native cost-sensitive weighting
+2,LogReg-L2,0.1843,0.0680,0.1704,0.0799,0.4582,0.1298,0.8182,0.0284,0.1488,0.2236,0.6509,0.6382,0.7951,class_weight=balanced
+3,Stacking,0.1813,0.0606,0.1418,0.0755,0.5673,0.1652,0.7016,0.0463,0.1150,0.1906,0.6519,0.6345,0.6930,class_weight=balanced
+4,GradBoost,0.1794,0.0716,0.0968,0.1266,0.0655,0.0657,0.9863,0.0127,0.2394,0.0997,0.6478,0.5259,0.9271,no native cost-sensitive weighting
+5,ExtraTrees,0.1793,0.0665,0.1895,0.0810,0.3855,0.1186,0.8799,0.0247,0.1818,0.2451,0.6655,0.6327,0.8481,class_weight=balanced_subsample
+6,ElasticNet,0.1722,0.0693,0.1596,0.0776,0.4509,0.1298,0.8110,0.0353,0.1420,0.2148,0.6442,0.6309,0.7879,class_weight=balanced
+7,LightGBM,0.1696,0.0732,0.0883,0.0867,0.1200,0.0802,0.9563,0.0186,0.1795,0.1297,0.6041,0.5382,0.9026,scale_pos_weight (fold-specific)
+8,RandomForest,0.1622,0.0573,0.1252,0.1016,0.1709,0.1070,0.9501,0.0178,0.1894,0.1747,0.6595,0.5605,0.9000,class_weight=balanced_subsample
+9,LogReg-L1,0.1602,0.0630,0.1419,0.0752,0.4364,0.1336,0.8015,0.0281,0.1308,0.2006,0.6235,0.6189,0.7781,class_weight=balanced
+10,SVM-RBF,0.1568,0.0831,0.1246,0.0775,0.2545,0.1029,0.9021,0.0250,0.1542,0.1888,0.6277,0.5783,0.8605,class_weight=balanced
+11,XGBoost,0.1515,0.0649,0.0882,0.0934,0.1782,0.1044,0.9221,0.0210,0.1364,0.1521,0.6064,0.5501,0.8743,scale_pos_weight (fold-specific)
+12,NaiveBayes,0.1274,0.0518,0.0697,0.0535,0.9345,0.0793,0.1700,0.0280,0.0718,0.1333,0.6340,0.5523,0.2191,no native cost-sensitive weighting
+13,Baseline,0.0717,0.0129,0.0168,0.0839,0.0800,0.0785,0.9368,0.0054,0.0800,0.0800,0.5084,0.5084,0.8818,no native cost-sensitive weighting
